@@ -1,0 +1,82 @@
+[
+  {
+    "id": "cli-1",
+    "nombre": "Juan Pérez",
+    "direccion": "Calle Principal 123",
+    "telefono": "555-1234",
+    "email": "juan@example.com",
+    "fechaRegistro": "2023-01-10T09:15:00Z"
+  },
+  {
+    "id": "cli-2",
+    "nombre": "María García",
+    "direccion": "Avenida Central 456",
+    "telefono": "555-5678",
+    "email": "maria@example.com",
+    "fechaRegistro": "2023-01-15T10:30:00Z"
+  },
+  {
+    "id": "cli-3",
+    "nombre": "Carlos López",
+    "direccion": "Boulevard Norte 789",
+    "telefono": "555-9012",
+    "email": "carlos@example.com",
+    "fechaRegistro": "2023-01-20T11:45:00Z"
+  },
+  {
+    "id": "cli-4",
+    "nombre": "Ana Martínez",
+    "direccion": "Calle Sur 101",
+    "telefono": "555-3456",
+    "email": "ana@example.com",
+    "fechaRegistro": "2023-02-05T14:20:00Z"
+  },
+  {
+    "id": "cli-5",
+    "nombre": "Pedro Rodríguez",
+    "direccion": "Avenida Este 202",
+    "telefono": "555-7890",
+    "email": "pedro@example.com",
+    "fechaRegistro": "2023-02-10T16:35:00Z"
+  },
+  {
+    "id": "cli-6",
+    "nombre": "Luisa Sánchez",
+    "direccion": "Calle Oeste 303",
+    "telefono": "555-2345",
+    "email": "luisa@example.com",
+    "fechaRegistro": "2023-02-15T08:50:00Z"
+  },
+  {
+    "id": "cli-7",
+    "nombre": "Jorge Díaz",
+    "direccion": "Boulevard Central 404",
+    "telefono": "555-6789",
+    "email": "jorge@example.com",
+    "fechaRegistro": "2023-03-01T12:05:00Z"
+  },
+  {
+    "id": "cli-8",
+    "nombre": "Sofía Ramírez",
+    "direccion": "Avenida Norte 505",
+    "telefono": "555-0123",
+    "email": "sofia@example.com",
+    "fechaRegistro": "2023-03-10T15:20:00Z"
+  },
+  {
+    "id": "cli-9",
+    "nombre": "Miguel Torres",
+    "direccion": "Calle Este 606",
+    "telefono": "555-4567",
+    "email": "miguel@example.com",
+    "fechaRegistro": "2023-03-15T17:35:00Z"
+  },
+  {
+    "id": "cli-10",
+    "nombre": "Elena Castro",
+    "direccion": "Boulevard Sur 707",
+    "telefono": "555-8901",
+    "email": "elena@example.com",
+    "fechaRegistro": "2023-03-20T09:50:00Z"
+  }
+]

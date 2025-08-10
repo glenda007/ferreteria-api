@@ -1,0 +1,82 @@
+[
+  {
+    "id": "prov-1",
+    "nombre": "Herramientas Profesionales S.A.",
+    "direccion": "Av. Industrial 1234",
+    "telefono": "555-1000",
+    "email": "contacto@herramientaspro.com",
+    "productosSuministrados": ["prod-1", "prod-3", "prod-8"]
+  },
+  {
+    "id": "prov-2",
+    "nombre": "Ferretería El Tornillo",
+    "direccion": "Calle Mayor 56",
+    "telefono": "555-2000",
+    "email": "ventas@eltornillo.com",
+    "productosSuministrados": ["prod-2", "prod-7"]
+  },
+  {
+    "id": "prov-3",
+    "nombre": "Distribuidora de Herramientas Eléctricas",
+    "direccion": "Boulevard Tecnológico 789",
+    "telefono": "555-3000",
+    "email": "info@herramientaselectricas.com",
+    "productosSuministrados": ["prod-4", "prod-10"]
+  },
+  {
+    "id": "prov-4",
+    "nombre": "Pinturas y Más",
+    "direccion": "Calle del Color 33",
+    "telefono": "555-4000",
+    "email": "ventas@pinturasymas.com",
+    "productosSuministrados": ["prod-5"]
+  },
+  {
+    "id": "prov-5",
+    "nombre": "Materiales de Construcción Total",
+    "direccion": "Av. Obra 101",
+    "telefono": "555-5000",
+    "email": "pedidos@materialestotal.com",
+    "productosSuministrados": ["prod-6"]
+  },
+  {
+    "id": "prov-6",
+    "nombre": "Abrasivos del Norte",
+    "direccion": "Calle Lija 202",
+    "telefono": "555-6000",
+    "email": "ventas@abrasivosnorte.com",
+    "productosSuministrados": ["prod-9"]
+  },
+  {
+    "id": "prov-7",
+    "nombre": "Suministros Industriales Integrales",
+    "direccion": "Zona Industrial 505",
+    "telefono": "555-7000",
+    "email": "info@suministrosintegrales.com",
+    "productosSuministrados": []
+  },
+  {
+    "id": "prov-8",
+    "nombre": "Ferretería Moderna",
+    "direccion": "Centro Comercial Plaza 88",
+    "telefono": "555-8000",
+    "email": "atencion@ferreteriamoderna.com",
+    "productosSuministrados": []
+  },
+  {
+    "id": "prov-9",
+    "nombre": "Distribuidora de Seguridad",
+    "direccion": "Av. Protección 707",
+    "telefono": "555-9000",
+    "email": "contacto@seguridadindustrial.com",
+    "productosSuministrados": []
+  },
+  {
+    "id": "prov-10",
+    "nombre": "Tornillería Especializada",
+    "direccion": "Calle del Tornillo 123",
+    "telefono": "555-1010",
+    "email": "ventas@tornilleriaespecial.com",
+    "productosSuministrados": []
+  }
+]

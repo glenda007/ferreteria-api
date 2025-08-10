@@ -1,0 +1,182 @@
+[
+  {
+    "id": "venta-1",
+    "clienteId": "cli-1",
+    "productos": [
+      {
+        "productoId": "prod-1",
+        "cantidad": 2,
+        "precioUnitario": 25.99
+      },
+      {
+        "productoId": "prod-2",
+        "cantidad": 1,
+        "precioUnitario": 8.50
+      }
+    ],
+    "total": 60.48,
+    "fechaVenta": "2023-04-01T10:15:00Z",
+    "estado": "completada"
+  },
+  {
+    "id": "venta-2",
+    "clienteId": "cli-3",
+    "productos": [
+      {
+        "productoId": "prod-4",
+        "cantidad": 1,
+        "precioUnitario": 89.99
+      }
+    ],
+    "total": 89.99,
+    "fechaVenta": "2023-04-02T14:30:00Z",
+    "estado": "completada"
+  },
+  {
+    "id": "venta-3",
+    "clienteId": "cli-5",
+    "productos": [
+      {
+        "productoId": "prod-3",
+        "cantidad": 3,
+        "precioUnitario": 15.75
+      },
+      {
+        "productoId": "prod-5",
+        "cantidad": 2,
+        "precioUnitario": 32.50
+      }
+    ],
+    "total": 113.25,
+    "fechaVenta": "2023-04-03T11:45:00Z",
+    "estado": "completada"
+  },
+  {
+    "id": "venta-4",
+    "clienteId": "cli-2",
+    "productos": [
+      {
+        "productoId": "prod-7",
+        "cantidad": 5,
+        "precioUnitario": 5.25
+      },
+      {
+        "productoId": "prod-9",
+        "cantidad": 2,
+        "precioUnitario": 4.50
+      }
+    ],
+    "total": 35.25,
+    "fechaVenta": "2023-04-04T16:20:00Z",
+    "estado": "completada"
+  },
+  {
+    "id": "venta-5",
+    "clienteId": "cli-8",
+    "productos": [
+      {
+        "productoId": "prod-6",
+        "cantidad": 10,
+        "precioUnitario": 12.99
+      }
+    ],
+    "total": 129.90,
+    "fechaVenta": "2023-04-05T09:10:00Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "venta-6",
+    "clienteId": "cli-4",
+    "productos": [
+      {
+        "productoId": "prod-8",
+        "cantidad": 1,
+        "precioUnitario": 7.80
+      },
+      {
+        "productoId": "prod-10",
+        "cantidad": 1,
+        "precioUnitario": 14.99
+      }
+    ],
+    "total": 22.79,
+    "fechaVenta": "2023-04-06T13:25:00Z",
+    "estado": "completada"
+  },
+  {
+    "id": "venta-7",
+    "clienteId": "cli-7",
+    "productos": [
+      {
+        "productoId": "prod-2",
+        "cantidad": 5,
+        "precioUnitario": 8.50
+      },
+      {
+        "productoId": "prod-3",
+        "cantidad": 2,
+        "precioUnitario": 15.75
+      }
+    ],
+    "total": 76.00,
+    "fechaVenta": "2023-04-07T15:40:00Z",
+    "estado": "completada"
+  },
+  {
+    "id": "venta-8",
+    "clienteId": "cli-10",
+    "productos": [
+      {
+        "productoId": "prod-5",
+        "cantidad": 1,
+        "precioUnitario": 32.50
+      },
+      {
+        "productoId": "prod-9",
+        "cantidad": 3,
+        "precioUnitario": 4.50
+      }
+    ],
+    "total": 46.00,
+    "fechaVenta": "2023-04-08T10:55:00Z",
+    "estado": "cancelada"
+  },
+  {
+    "id": "venta-9",
+    "clienteId": "cli-6",
+    "productos": [
+      {
+        "productoId": "prod-1",
+        "cantidad": 1,
+        "precioUnitario": 25.99
+      },
+      {
+        "productoId": "prod-4",
+        "cantidad": 1,
+        "precioUnitario": 89.99
+      },
+      {
+        "productoId": "prod-7",
+        "cantidad": 2,
+        "precioUnitario": 5.25
+      }
+    ],
+    "total": 126.48,
+    "fechaVenta": "2023-04-09T12:30:00Z",
+    "estado": "completada"
+  },
+  {
+    "id": "venta-10",
+    "clienteId": "cli-9",
+    "productos": [
+      {
+        "productoId": "prod-10",
+        "cantidad": 2,
+        "precioUnitario": 14.99
+      }
+    ],
+    "total": 29.98,
+    "fechaVenta": "2023-04-10T17:15:00Z",
+    "estado": "pendiente"
+  }
+]

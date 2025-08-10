@@ -1,0 +1,102 @@
+[
+  {
+    "id": "prod-1",
+    "nombre": "Martillo de carpintero",
+    "descripcion": "Martillo profesional con mango de fibra de vidrio",
+    "precio": 25.99,
+    "stock": 50,
+    "categoria": "Herramientas manuales",
+    "proveedorId": "prov-1",
+    "fechaCreacion": "2023-01-15T10:30:00Z"
+  },
+  {
+    "id": "prod-2",
+    "nombre": "Destornillador Phillips",
+    "descripcion": "Destornillador tamaño medio punta Phillips",
+    "precio": 8.50,
+    "stock": 120,
+    "categoria": "Herramientas manuales",
+    "proveedorId": "prov-2",
+    "fechaCreacion": "2023-01-20T14:15:00Z"
+  },
+  {
+    "id": "prod-3",
+    "nombre": "Llave ajustable",
+    "descripcion": "Llave ajustable de 10 pulgadas",
+    "precio": 15.75,
+    "stock": 80,
+    "categoria": "Herramientas manuales",
+    "proveedorId": "prov-1",
+    "fechaCreacion": "2023-02-05T09:20:00Z"
+  },
+  {
+    "id": "prod-4",
+    "nombre": "Taladro inalámbrico",
+    "descripcion": "Taladro percutor 18V con 2 baterías",
+    "precio": 89.99,
+    "stock": 25,
+    "categoria": "Herramientas eléctricas",
+    "proveedorId": "prov-3",
+    "fechaCreacion": "2023-02-10T11:45:00Z"
+  },
+  {
+    "id": "prod-5",
+    "nombre": "Pintura blanca mate",
+    "descripcion": "Pintura acrílica blanca mate 4L",
+    "precio": 32.50,
+    "stock": 40,
+    "categoria": "Pinturas",
+    "proveedorId": "prov-4",
+    "fechaCreacion": "2023-02-15T13:10:00Z"
+  },
+  {
+    "id": "prod-6",
+    "nombre": "Cemento rápido",
+    "descripcion": "Cemento de fraguado rápido 5kg",
+    "precio": 12.99,
+    "stock": 60,
+    "categoria": "Materiales de construcción",
+    "proveedorId": "prov-5",
+    "fechaCreacion": "2023-03-01T08:30:00Z"
+  },
+  {
+    "id": "prod-7",
+    "nombre": "Tornillos para madera",
+    "descripcion": "Paquete de 100 tornillos para madera 3x40mm",
+    "precio": 5.25,
+    "stock": 200,
+    "categoria": "Fijaciones",
+    "proveedorId": "prov-2",
+    "fechaCreacion": "2023-03-10T10:15:00Z"
+  },
+  {
+    "id": "prod-8",
+    "nombre": "Cinta métrica",
+    "descripcion": "Cinta métrica de 5 metros",
+    "precio": 7.80,
+    "stock": 90,
+    "categoria": "Herramientas manuales",
+    "proveedorId": "prov-1",
+    "fechaCreacion": "2023-03-15T14:50:00Z"
+  },
+  {
+    "id": "prod-9",
+    "nombre": "Lija para madera",
+    "descripcion": "Paquete de 10 hojas de lija grano 120",
+    "precio": 4.50,
+    "stock": 150,
+    "categoria": "Abrasivos",
+    "proveedorId": "prov-6",
+    "fechaCreacion": "2023-03-20T16:25:00Z"
+  },
+  {
+    "id": "prod-10",
+    "nombre": "Broca para concreto",
+    "descripcion": "Juego de 5 brocas para concreto 6mm",
+    "precio": 14.99,
+    "stock": 45,
+    "categoria": "Accesorios para herramientas",
+    "proveedorId": "prov-3",
+    "fechaCreacion": "2023-04-01T09:40:00Z"
+  }
+]
